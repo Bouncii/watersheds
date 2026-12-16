@@ -1,2 +1,3 @@
 /dalles_chartreuse
 *.npz
+/__pycache__
