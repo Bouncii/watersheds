@@ -46,7 +46,7 @@ def suivre_goutte(direction: np.ndarray, ligne: int, colonne: int) -> list[tuple
 
 
 if __name__ == "__main__":
-    mnt = charger_mnt("chartreuse_mnt.npz")
+    mnt = charger_mnt("chartreuse_mnt_rempli.npz")  # produit par cuvettes.py
     Z = mnt.Z
     direction = directions_d8(Z, mnt.res)
     nb_arrets = np.sum(direction == ARRET)
